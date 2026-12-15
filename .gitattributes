@@ -1,0 +1,9 @@
+# These two training inputs are hash-checked byte for byte in Colab.
+data/branch_pairs_v2.json -text
+data/branch_pairs_v3.json -text
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.ipynb text eol=lf
+*.png binary
+*.pdf binary

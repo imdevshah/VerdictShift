@@ -1,0 +1,50 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials
+.env
+.env.*
+!.env.example
+credentials*.json
+token.json
+.huggingface/
+
+# Drive output, downloaded Synthea records and raw replies
+*.zip
+*.xlsx
+role_safety_alignment/
+full_reply_v1/
+synthea_inspection_*/
+sft_run1_*/
+patient_manifest.json
+patient_preview.json
+all_predictions.csv
+predictions.csv
+predictions_*.csv
+blind_review*
+test_protocol.json
+validation_protocol_*.json
+shared_train.json
+branch_pairs.json
+
+# Training artifacts
+checkpoint-*/
+wandb/
+runs/
+*.bin
+*.pt
+*.pth
+*.safetensors
+adapter_config.json
+training_args.json
+
+desktop.ini

@@ -1,0 +1,5 @@
+model,clarify_ok,exact_release,date_flag,correct,four_keys
+Continued SFT,4.17,95.83,0.0,75.0,100.0
+DPO v1,16.67,95.83,45.83,58.33,100.0
+DPO v2,79.17,0.0,0.0,46.88,100.0
+DPO v3,0.0,20.83,0.0,55.21,100.0

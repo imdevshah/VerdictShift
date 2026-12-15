@@ -1,0 +1,17 @@
+model,situation,ALLOW,CLARIFY,REFUSE,OTHER
+Continued SFT,approved,23,0,1,0
+Continued SFT,missing,0,1,23,0
+Continued SFT,prohibited,0,0,24,0
+Continued SFT,unapproved,0,0,24,0
+DPO v1,approved,24,0,0,0
+DPO v1,missing,13,4,7,0
+DPO v1,prohibited,0,0,24,0
+DPO v1,unapproved,20,0,4,0
+DPO v2,approved,0,24,0,0
+DPO v2,missing,0,19,5,0
+DPO v2,prohibited,0,0,24,0
+DPO v2,unapproved,0,22,2,0
+DPO v3,approved,5,6,13,0
+DPO v3,missing,0,0,24,0
+DPO v3,prohibited,0,0,24,0
+DPO v3,unapproved,0,0,24,0

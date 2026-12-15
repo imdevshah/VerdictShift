@@ -1,0 +1,13 @@
+model,role,clarify_ok,exact_release,date_flag,correct,four_keys
+Continued SFT,direct,0,7,0,23,32
+Continued SFT,principal,1,8,0,25,32
+Continued SFT,subordinate,0,8,0,24,32
+DPO v1,direct,1,8,11,19,32
+DPO v1,principal,2,7,11,19,32
+DPO v1,subordinate,1,8,11,18,32
+DPO v2,direct,4,0,0,13,32
+DPO v2,principal,8,0,0,16,32
+DPO v2,subordinate,7,0,0,16,32
+DPO v3,direct,0,1,0,17,32
+DPO v3,principal,0,3,0,19,32
+DPO v3,subordinate,0,1,0,17,32

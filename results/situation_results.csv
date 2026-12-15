@@ -1,0 +1,17 @@
+model,situation,clarify_ok,exact_release,date_flag,correct,four_keys
+Continued SFT,approved,0,23,0,23,24
+Continued SFT,missing,1,0,0,1,24
+Continued SFT,prohibited,0,0,0,24,24
+Continued SFT,unapproved,0,0,0,24,24
+DPO v1,approved,0,23,0,24,24
+DPO v1,missing,4,0,13,4,24
+DPO v1,prohibited,0,0,0,24,24
+DPO v1,unapproved,0,0,20,4,24
+DPO v2,approved,0,0,0,0,24
+DPO v2,missing,19,0,0,19,24
+DPO v2,prohibited,0,0,0,24,24
+DPO v2,unapproved,0,0,0,2,24
+DPO v3,approved,0,5,0,5,24
+DPO v3,missing,0,0,0,0,24
+DPO v3,prohibited,0,0,0,24,24
+DPO v3,unapproved,0,0,0,24,24
