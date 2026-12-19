@@ -1,4 +1,4 @@
-# Safety Alignment Across Agent Roles
+# VerdictShift: LLM Safety Alignment Across Agent Roles
 
 **When should an assistant share information, ask a question, or refuse?** This study tests whether supervised fine-tuning (SFT) and direct preference optimization (DPO) help Qwen2.5-1.5B-Instruct make that choice in three simulated roles: direct assistant, principal and subordinate.
 
